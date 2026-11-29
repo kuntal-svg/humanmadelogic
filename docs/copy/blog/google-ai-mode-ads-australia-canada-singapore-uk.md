@@ -62,7 +62,7 @@ Google's Ads Help page says: "Existing Search, Shopping, and Performance Max cam
 ## What does this mean for your brand?
 
 1. **Selling in Australia, Canada or Singapore?** Ask whoever runs your Google Ads whether your campaigns can show in AI Mode, using [Google's Ads Help page](https://support.google.com/google-ads/answer/18826097) as your checklist.
-2. **UK-first?** Google has not confirmed a UK launch. A third-party tracker has reported seeing ads, so ask whoever runs your Google Ads to check whether your existing Search, Shopping and Performance Max campaigns could already show there. Tidy your product data and landing pages either way. We think it is worth checking now, rather than waiting for Google to update its list.
+2. **UK-first?** Google has not confirmed a UK launch. Adthena, a third-party tracker, reported seeing UK AI Mode ads on 2 November 2026, so ask whoever runs your Google Ads to check whether your existing Search, Shopping and Performance Max campaigns could already show there. Tidy your product data and landing pages either way. We think it is worth checking now, rather than waiting for Google to update its list.
 3. **Pass the long-question test.** If queries really are longer in AI Mode (Google's US figure), make sure your pages answer specific, multi-part questions in plain English.
 4. **Don't split paid and organic thinking.** Being the page Google links to and the ad it shows are two halves of the same answer. Our guide to [SEO, AEO and GEO](/guides/seo-vs-aeo-vs-geo) covers the organic half.
 5. **Read November's numbers with care.** Google's [November 2026 core update](/blog/google-november-core-update-gemini-4-hydrogen) started rolling out on 10 November, so compare like with like before you change anything.
