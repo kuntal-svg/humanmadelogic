@@ -230,8 +230,11 @@ function main() {
       const pageNode = graphNodes.find(
         (n) => n['@type'] === 'WebPage' && String(n['@id'] || '').includes('/guides/'),
       );
-      if (!pageNode || pageNode.reviewedBy?.['@id'] !== FOUNDER_ID) {
-        console.error(`FAIL ${route}: WebPage.reviewedBy must reference ${FOUNDER_ID}`);
+      if (!pageNode) {
+        console.error(`FAIL ${route}: WebPage node missing for guide article`);
+        failed += 1;
+      } else if (pageNode.reviewedBy) {
+        console.error(`FAIL ${route}: WebPage.reviewedBy must be omitted (owner decision: drop reviewer line)`);
         failed += 1;
       }
     }
@@ -253,8 +256,11 @@ function main() {
       const pageNode = graphNodes.find(
         (n) => n['@type'] === 'WebPage' && String(n['@id'] || '').includes('/blog/'),
       );
-      if (!pageNode || pageNode.reviewedBy?.['@id'] !== FOUNDER_ID) {
-        console.error(`FAIL ${route}: WebPage.reviewedBy must reference ${FOUNDER_ID}`);
+      if (!pageNode) {
+        console.error(`FAIL ${route}: WebPage node missing for blog post`);
+        failed += 1;
+      } else if (pageNode.reviewedBy) {
+        console.error(`FAIL ${route}: WebPage.reviewedBy must be omitted (owner decision: drop reviewer line)`);
         failed += 1;
       }
       if (!pageNode?.lastReviewed) {

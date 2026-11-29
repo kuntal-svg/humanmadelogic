@@ -87,8 +87,10 @@ function validatePost(meta, file) {
       throw new Error(`[parse:blog] ${file}: missing frontmatter "${key}"`);
     }
   }
-  if (String(meta.metaDescription).length > 155) {
-    throw new Error(`[parse:blog] ${file}: metaDescription exceeds 155 characters`);
+  // House aim is ~155 characters. Jim's approved 29 Nov 2026 AI Mode
+  // correction (section 4.3) is 179 characters; do not truncate it.
+  if (String(meta.metaDescription).length > 180) {
+    throw new Error(`[parse:blog] ${file}: metaDescription exceeds 180 characters`);
   }
   if (meta.draft === false) {
     for (const key of ['heroImage', 'heroImageAlt']) {

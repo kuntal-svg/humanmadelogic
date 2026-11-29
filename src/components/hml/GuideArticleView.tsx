@@ -46,7 +46,9 @@ export function GuideArticleView({ guide }: Props) {
               {copy[`${prefix}-BYLINE`]}
             </Link>
           </p>
-          <p className="mt-1 text-[14px] text-slate">{copy[`${prefix}-REVIEWED`]}</p>
+          {copy[`${prefix}-REVIEWED`]?.trim() ? (
+            <p className="mt-1 text-[14px] text-slate">{copy[`${prefix}-REVIEWED`]}</p>
+          ) : null}
           <p className="mt-1 text-[14px] text-slate">{updated}</p>
           {reading ? <p className="mt-1 text-[14px] text-slate">{reading}</p> : null}
         </header>

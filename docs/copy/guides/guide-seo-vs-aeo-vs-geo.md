@@ -13,7 +13,7 @@ Rows: 39, all NEW. Body copy in the table: about 685 words. Full article: about 
 | G1-BREADCRUMB | Breadcrumb | NEW | Home > Guides > SEO vs AEO vs GEO | 33 |  |
 | G1-H1 | Article header > H1 | NEW | SEO vs AEO vs GEO: what each one means for a small business | 59 | SS's H1, word for word |
 | G1-BYLINE | Article header > Author | NEW | Rowan Blake | 11 | Pawan, 10 Nov 1:36 PM IST |
-| G1-REVIEWED | Article header > Line under the author | NEW | Reviewed by Kuntal Khanapurkar, Founder | 39 | Pawan, 10 Nov 1:36 PM IST |
+| G1-REVIEWED | Article header > Line under the author | REMOVED |  |  | Removed 29 Nov 2026, owner decision: drop reviewer line everywhere. Pawan, 10 Nov 1:36 PM IST |
 | G1-BIO | Article footer > Author bio | NEW | Rowan Blake writes plain-English guides for founders at Human Made Logic, on being remembered, found and named. Rowan Blake is the pen name of our guides team. | 159 | Pawan's bio plus pen-name line, Pawan decision 10 Nov, 1:52 PM IST |
 | G1-UPDATED | Article header > Last updated | NEW | Last updated: [TBC: publish date, pending the guides hub going live] | 68 | GUIDES-PLAN.md publish date. Set on publish. Don't change it unless the content really changes (Google's people-first guidance) |
 | G1-S1-H2 | Section 1 > H2 | NEW | The short answer | 16 |  |
@@ -77,7 +77,6 @@ Rows: 39, all NEW. Body copy in the table: about 685 words. Full article: about 
 # SEO vs AEO vs GEO: what each one means for a small business
 
 **By Rowan Blake**
-Reviewed by Kuntal Khanapurkar, Founder
 Last updated: [TBC: publish date, pending the guides hub going live]
 
 ## The short answer
@@ -108,7 +107,7 @@ GEO stands for generative engine optimisation. It's the work of making your bran
 
 When someone asks an AI assistant "who are the best indie skincare brands in the UK?", the assistant builds an answer from what it can find and what it has learned. Exactly how each tool picks its sources isn't fully public, so treat anyone who claims to know the formula with caution. What's reasonable to say is that a brand described clearly and consistently, on its own site and on other sites, is easier for any system to understand and repeat.
 
-Some of the practical side is documented. OpenAI and Perplexity both publish guidance on the crawlers their search features use and how sites can allow them ([OpenAI](https://platform.openai.com/docs/bots), [Perplexity](https://docs.perplexity.ai/guides/bots)). Our guide to getting cited by ChatGPT covers that step by step.
+Some of the practical side is documented. OpenAI and Perplexity both publish guidance on the crawlers their search features use and how sites can allow them ([OpenAI](https://developers.openai.com/api/docs/bots), [Perplexity](https://docs.perplexity.ai/docs/resources/perplexity-crawlers)). Our guide to getting cited by ChatGPT covers that step by step.
 
 ## How they overlap, and why you plan them together
 
@@ -171,11 +170,13 @@ Or [ask about the Authority Kit](/contact). We reply within one working day.
 ---
 **About the author.** Rowan Blake writes plain-English guides for founders at Human Made Logic, on being remembered, found and named. Rowan Blake is the pen name of our guides team.
 
-**Sources** (checked by Lila and re-verified by Pamala on 10 Nov 2026. Re-check on publish day: every quote and link below)
+**Sources**
+
+We check every quote and link against the original source before we publish, and again each time we update this guide. Last checked: 29 November 2026.
 - Google Search Central, "Creating helpful, reliable, people-first content": https://developers.google.com/search/docs/fundamentals/creating-helpful-content
 - Google Search Central, "AI features and your website": https://developers.google.com/search/docs/appearance/ai-features
-- OpenAI, "Overview of OpenAI Crawlers": https://platform.openai.com/docs/bots
-- Perplexity, "Perplexity Crawlers": https://docs.perplexity.ai/guides/bots
+- OpenAI, "Overview of OpenAI Crawlers": https://developers.openai.com/api/docs/bots
+- Perplexity, "Perplexity Crawlers": https://docs.perplexity.ai/docs/resources/perplexity-crawlers
 
 ## Pamala QA (10 Nov 2026)
 Clean on: one H1; meta title 53 and description 146; British spelling; no dashes or Oxford commas; lead line not used; byline, "Reviewed by" line and bio exactly as Pawan decided; no invented clients, stats or timelines; no guarantee; answer-first blocks 50 to 57 words; FAQ answers 47 to 51 words; all Chars recomputed and correct.

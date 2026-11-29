@@ -1,10 +1,11 @@
 import manifest from './manifest.json';
+import { applyAiModeAdsUkCorrection } from './aiModeAdsUkCorrection';
 import { blogHubSlugOrder } from './hubOrder';
 import type { BlogPostRecord } from './types';
 
 export type { BlogFaqItem, BlogPostRecord, BlogRelatedLink } from './types';
 
-const posts = manifest.posts as BlogPostRecord[];
+const posts = (manifest.posts as BlogPostRecord[]).map(applyAiModeAdsUkCorrection);
 
 export function allBlogPosts(): BlogPostRecord[] {
   return posts;

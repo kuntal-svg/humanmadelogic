@@ -5,7 +5,7 @@ export const blogHeroAlts: Record<string, string> = {
   'chatgpt-businesses-business-hub':
     'A hand stamping a tick on one yellow business card in a grid of grey cards',
   'google-ai-mode-ads-australia-canada-singapore-uk':
-    'Ad tags hanging on a line, three filled and one dotted outline still to come',
+    'Google AI Mode ads: Australia, Canada, Singapore and a UK update | Human Made Logic',
   'uk-rules-check-cma-asa':
     'A five-star review card with one star peeling off, beside a price tag with a hidden fee folded underneath',
   'consumer-trends-2027-trust-proof-outcomes':
