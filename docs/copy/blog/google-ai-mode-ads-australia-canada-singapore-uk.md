@@ -5,7 +5,7 @@ metaTitle: Google AI Mode ads: Australia, Canada, Singapore and a UK update
 metaDescription: Google is scaling ads in AI Mode in Australia, Canada and Singapore. It still lists the UK as planned for Q4 2026. A third-party tracker reported seeing UK ads on 2 November 2026.
 date: 2026-11-18
 updated: 2026-11-30
-excerpt: Google is scaling ads in AI Mode in Australia, Canada and Singapore, and plans to add the UK in Q4 2026. Here's what changed and what to check before you spend.
+excerpt: Google is scaling ads in AI Mode in Australia, Canada and Singapore. It still lists the UK as planned for Q4 2026. A third-party tracker reported seeing UK ads on 2 November 2026.
 heroImage: /blog/google-ai-mode-ads-australia-canada-singapore-uk-hero.webp
 heroImageAlt: Google AI Mode ads: Australia, Canada, Singapore and a UK update | Human Made Logic
 cardImage: /blog/cards/google-ai-mode-ads-australia-canada-singapore-uk.webp
@@ -32,6 +32,8 @@ Two smaller details are worth knowing. Google says "Ads will be clearly labeled 
 - **Australia, Canada and Singapore:** on Google's list of countries where ads in AI Mode are scaling now ([Google, 28 Oct 2026, opened 29 Nov 2026](https://blog.google/products/ads-commerce/ads-in-ai-mode-global/)). Google's Ads Help page also lists all three for ads within AI Overviews and AI Mode, in English ([Google Ads Help, opened 29 Nov 2026](https://support.google.com/google-ads/answer/18826097)).
 - **United Kingdom:** still listed as planned for Q4 2026 in Google's 28 October post (opened 29 Nov 2026). Google's Ads Help page lists countries for ads within AI Overviews and AI Mode. The UK is not on that list (opened 29 Nov 2026). The same page says the list "may not be exhaustive" and that Google "continuously tests and expands ad serving across countries, territories, and languages" ([Google Ads Help](https://support.google.com/google-ads/answer/18826097)).
 - **What a third-party tracker reported:** Adthena, which monitors search ads, said on 2 November 2026 that "Google's AI Mode ads are already live in the UK, just days after Google said they were coming in Q4." It said it started monitoring "the day after Google's announcement" and that "the first sponsored placements were already there" ([Adthena, 2 Nov 2026](https://www.adthena.com/resources/blog/google-ai-mode-ads-uk/)). We have not verified those sightings ourselves. Google has not confirmed them.
+
+Google's Ads Help FAQ lists two items (opened 29 November 2026). It says: "Ads above or below AI Overviews: All 200+ countries and territories, and all languages, where AI Overviews are available." It then lists "Ads within AI Overviews and AI Mode" separately, with a shorter country list ([Google Ads Help](https://support.google.com/google-ads/answer/18826097)).
 
 ## What numbers does Google give? (Both are US figures)
 
