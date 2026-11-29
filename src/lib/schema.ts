@@ -672,7 +672,6 @@ export function guideArticleGraph({
     url,
     name: webPageTitle,
     isPartOf: { '@id': WEBSITE_ID },
-    reviewedBy: { '@id': FOUNDER_ID },
     breadcrumb: { '@id': pageId(path, 'breadcrumb') },
     inLanguage: siteConfig.locale,
   };
@@ -807,7 +806,6 @@ export function blogPostingGraph({
     url,
     name: webPageTitle,
     isPartOf: { '@id': WEBSITE_ID },
-    reviewedBy: { '@id': FOUNDER_ID },
     breadcrumb: { '@id': pageId(path, 'breadcrumb') },
     inLanguage: siteConfig.locale,
   };

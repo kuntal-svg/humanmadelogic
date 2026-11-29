@@ -1,6 +1,7 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import type { BlogPostRecord } from '@/config/blog';
+import { AI_MODE_ADS_UK_SLUG, aiModeAdsUkUpdatedNote } from '@/config/blog/aiModeAdsUkCorrection';
 import { loadBlogArticle } from '@/lib/hml/blogFullArticle';
 import { blogPublishedLine, blogUpdatedLine } from '@/lib/hml/blogDates';
 import { splitAfterParagraphs, splitBeforeSources } from '@/lib/hml/splitBlogArticleHtml';
@@ -52,12 +53,17 @@ export function BlogPostView({ post }: Props) {
               {copy['BLOG-BYLINE']}
             </Link>
           </p>
-          <p className="mt-1 text-[14px] text-slate">{copy['BLOG-REVIEWED']}</p>
+          {copy['BLOG-REVIEWED']?.trim() ? (
+            <p className="mt-1 text-[14px] text-slate">{copy['BLOG-REVIEWED']}</p>
+          ) : null}
           <p className="mt-1 text-[14px] text-slate">{blogPublishedLine(post.date)}</p>
-          {post.updated !== post.date ? (
+          {post.slug === AI_MODE_ADS_UK_SLUG ? null : post.updated !== post.date ? (
             <p className="mt-1 text-[14px] text-slate">{blogUpdatedLine(post.updated)}</p>
           ) : null}
           <p className="mt-1 text-[14px] text-slate">{reading}</p>
+          {post.slug === AI_MODE_ADS_UK_SLUG ? (
+            <p className="mt-6 text-[15px] leading-[1.65] text-obsidian">{aiModeAdsUkUpdatedNote()}</p>
+          ) : null}
         </header>
 
         <div className="mx-auto mt-12 min-w-0 max-w-full px-5 sm:max-w-editorial sm:px-8 lg:px-12">

@@ -15,7 +15,7 @@ const MONTH_LONG = [
 ] as const;
 
 /** Deterministic British date from `YYYY-MM-DD` (no runtime locale / timezone drift). */
-function formatBritishDate(isoDate: string, month: 'short' | 'long') {
+export function formatBritishDate(isoDate: string, month: 'short' | 'long') {
   const [y, m, d] = isoDate.split('-').map((part) => Number.parseInt(part, 10));
   if (!y || !m || !d || m < 1 || m > 12) {
     return isoDate;

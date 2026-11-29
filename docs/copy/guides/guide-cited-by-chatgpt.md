@@ -13,7 +13,7 @@ Rows: 43, all NEW. Body copy in the table: about 745 words. Full article: about 
 | G2-BREADCRUMB | Breadcrumb | NEW | Home > Guides > Get cited by ChatGPT | 36 | As in SS's schema note |
 | G2-H1 | Article header > H1 | NEW | How to get your brand cited by ChatGPT (and other AI assistants) | 64 | SS's H1, word for word |
 | G2-BYLINE | Article header > Author | NEW | Rowan Blake | 11 | Pawan, 10 Nov 1:36 PM IST |
-| G2-REVIEWED | Article header > Line under the author | NEW | Reviewed by Kuntal Khanapurkar, Founder | 39 | Pawan, 10 Nov 1:36 PM IST |
+| G2-REVIEWED | Article header > Line under the author | REMOVED |  |  | Removed 29 Nov 2026, owner decision: drop reviewer line everywhere. Pawan, 10 Nov 1:36 PM IST |
 | G2-BIO | Article footer > Author bio | NEW | Rowan Blake writes plain-English guides for founders at Human Made Logic, on being remembered, found and named. Rowan Blake is the pen name of our guides team. | 159 | Pawan's bio plus pen-name line, Pawan decision 10 Nov, 1:52 PM IST |
 | G2-UPDATED | Article header > Last updated | NEW | Last updated: [TBC: publish date, pending the guides hub going live] | 68 | GUIDES-PLAN.md publish date. Set on publish. Don't change it unless the content really changes (Google's people-first guidance) |
 | G2-S1-H2 | Section 1 > H2 | NEW | The short answer | 16 |  |
@@ -78,7 +78,6 @@ Rows: 43, all NEW. Body copy in the table: about 745 words. Full article: about 
 # How to get your brand cited by ChatGPT (and other AI assistants)
 
 **By Rowan Blake**
-Reviewed by Kuntal Khanapurkar, Founder
 Last updated: [TBC: publish date, pending the guides hub going live]
 
 ## The short answer
@@ -93,7 +92,7 @@ What you can do is give these tools every reason to understand you, trust you an
 
 It draws on pages its search crawler is allowed to read. OpenAI says sites that opt out of its OAI-SearchBot crawler won't be shown in ChatGPT search answers, apart from plain navigational links. It doesn't publish how sources are then chosen, so clear, direct pages that other sites back up are your best bet.
 
-OpenAI also separates search from training. Its documentation describes OAI-SearchBot as the crawler for search and GPTBot as the crawler for content that may be used to train its models, and it says each setting is independent ([OpenAI](https://platform.openai.com/docs/bots)). So you can appear in ChatGPT search while opting out of training.
+OpenAI also separates search from training. Its documentation describes OAI-SearchBot as the crawler for search and GPTBot as the crawler for content that may be used to train its models, and it says each setting is independent ([OpenAI](https://developers.openai.com/api/docs/bots)). So you can appear in ChatGPT search while opting out of training.
 
 ## Step 1: Check what AI says about you today
 
@@ -125,7 +124,7 @@ This is the same answer-first habit that helps with featured snippets in search.
 
 ## Step 4: Let the right crawlers in
 
-Check your robots.txt file (yoursite.com/robots.txt). If it blocks the crawlers AI tools use for search, those tools may not be able to show your pages in their results. OpenAI recommends allowing OAI-SearchBot and Perplexity recommends allowing PerplexityBot if you want to appear in their results ([OpenAI](https://platform.openai.com/docs/bots), [Perplexity](https://docs.perplexity.ai/guides/bots)).
+Check your robots.txt file (yoursite.com/robots.txt). If it blocks the crawlers AI tools use for search, those tools may not be able to show your pages in their results. OpenAI recommends allowing OAI-SearchBot and Perplexity recommends allowing PerplexityBot if you want to appear in their results ([OpenAI](https://developers.openai.com/api/docs/bots), [Perplexity](https://docs.perplexity.ai/docs/resources/perplexity-crawlers)).
 
 A simple example:
 
@@ -140,7 +139,7 @@ User-agent: GPTBot
 Disallow: /
 ```
 
-The GPTBot lines are optional. They only cover training, so leave them out if you're happy for your content to be used that way. Some hosting and security tools block bots by default, so check those settings too. OpenAI says it can take around 24 hours for its search systems to adjust after a robots.txt change ([OpenAI](https://platform.openai.com/docs/bots)), and Perplexity says changes may take up to 24 hours to be reflected ([Perplexity](https://docs.perplexity.ai/guides/bots)).
+The GPTBot lines are optional. They only cover training, so leave them out if you're happy for your content to be used that way. Some hosting and security tools block bots by default, so check those settings too. OpenAI says it can take around 24 hours for its search systems to adjust after a robots.txt change ([OpenAI](https://developers.openai.com/api/docs/bots)), and Perplexity says changes may take up to 24 hours to be reflected ([Perplexity](https://docs.perplexity.ai/docs/resources/perplexity-crawlers)).
 
 For Google's AI features, Google says robots.txt rules for Googlebot are the control, and a page must be indexed and eligible to show in Google Search with a snippet ([Google Search Central](https://developers.google.com/search/docs/appearance/ai-features)). If your pages already show in Google Search with a snippet, there's no extra technical step for its AI features.
 
@@ -173,7 +172,7 @@ Over a few months the log shows which sources keep coming up, which becomes your
 
 ## Can I pay to be listed in ChatGPT?
 
-Not as a citation. OpenAI's crawler documentation lists OAI-AdsBot, which checks the safety of pages submitted as ads on ChatGPT ([OpenAI](https://platform.openai.com/docs/bots)). But an ad is a paid placement, not your brand being cited in an answer, and nobody can sell you a guaranteed citation. Check OpenAI's current ads information before you spend anything.
+Not as a citation. OpenAI's crawler documentation lists OAI-AdsBot, which checks the safety of pages submitted as ads on ChatGPT ([OpenAI](https://developers.openai.com/api/docs/bots)). But an ad is a paid placement, not your brand being cited in an answer, and nobody can sell you a guaranteed citation. Check OpenAI's current ads information before you spend anything.
 
 ## Questions about getting cited by AI
 
@@ -203,9 +202,11 @@ Or [start a project](/contact). We reply within one working day.
 ---
 **About the author.** Rowan Blake writes plain-English guides for founders at Human Made Logic, on being remembered, found and named. Rowan Blake is the pen name of our guides team.
 
-**Sources** (checked by Lila and re-verified by Pamala on 10 Nov 2026. Re-check on publish day: every quote, the two 24 hour figures, OAI-AdsBot and every link below)
-- OpenAI, "Overview of OpenAI Crawlers": https://platform.openai.com/docs/bots
-- Perplexity, "Perplexity Crawlers": https://docs.perplexity.ai/guides/bots
+**Sources**
+
+We check every quote and link against the original source before we publish, and again each time we update this guide. Crawler names and timings change often, so we check those first. Last checked: 29 November 2026.
+- OpenAI, "Overview of OpenAI Crawlers": https://developers.openai.com/api/docs/bots
+- Perplexity, "Perplexity Crawlers": https://docs.perplexity.ai/docs/resources/perplexity-crawlers
 - Google Search Central, "AI features and your website": https://developers.google.com/search/docs/appearance/ai-features
 - Google Search Central, "Creating helpful, reliable, people-first content": https://developers.google.com/search/docs/fundamentals/creating-helpful-content
 - Google, Maps User Generated Content Policy, "Prohibited & restricted content": https://support.google.com/contributionpolicy/answer/7400114
