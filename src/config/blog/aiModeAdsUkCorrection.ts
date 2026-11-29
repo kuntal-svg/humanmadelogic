@@ -7,11 +7,10 @@ export const AI_MODE_ADS_UK_SLUG = 'google-ai-mode-ads-australia-canada-singapor
  * Visible "Updated" date and schema dateModified / lastReviewed for the
  * AI Mode UK correction on /blog/google-ai-mode-ads-australia-canada-singapore-uk.
  *
- * Preview value: 30 November 2026, as proposed in Jim's 29 Nov 2026 correction
- * draft (section 3 and 4.13). Change this one constant to the actual publish
- * day before the production deploy.
+ * Publish day: 29 November 2026 (IST). `blogIsoDateTime` stamps this date at
+ * 15:00 +05:30, which is 2026-11-29T15:00:00+05:30.
  */
-export const AI_MODE_ADS_UK_CORRECTION_DATE = '2026-11-30';
+export const AI_MODE_ADS_UK_CORRECTION_DATE = '2026-11-29';
 
 const UPDATE_NOTE_AFTER_DATE =
   'Adthena, a third-party tracker, reported seeing UK AI Mode ads on 2 November 2026. Google has not officially confirmed UK availability. Its 28 October 2026 post still lists the UK as planned for Q4 2026. Its Ads Help country list still omits the UK. We opened both Google sources on 29 November 2026.';
