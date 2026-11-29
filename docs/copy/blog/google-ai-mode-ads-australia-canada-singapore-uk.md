@@ -6,10 +6,10 @@ metaDescription: Google is scaling ads in AI Mode in Australia, Canada and Singa
 date: 2026-11-18
 updated: 2026-11-30
 excerpt: Google is scaling ads in AI Mode in Australia, Canada and Singapore. It still lists the UK as planned for Q4 2026. A third-party tracker reported seeing UK ads on 2 November 2026.
-heroImage: /blog/google-ai-mode-ads-australia-canada-singapore-uk-hero.webp
+heroImage: /blog/google-ai-mode-ads-uk-update_v2-hero.webp
 heroImageAlt: Google AI Mode ads: Australia, Canada, Singapore and a UK update | Human Made Logic
-cardImage: /blog/cards/google-ai-mode-ads-australia-canada-singapore-uk.webp
-cardImage2x: /blog/cards/google-ai-mode-ads-australia-canada-singapore-uk@2x.webp
+cardImage: /blog/cards/google-ai-mode-ads-uk-update_v2.webp
+cardImage2x: /blog/cards/google-ai-mode-ads-uk-update_v2@2x.webp
 ogImage: /og/blog/og_google-ai-mode-ads-uk-update_1200x630_v2.png
 readingMinutes: 0
 draft: false
