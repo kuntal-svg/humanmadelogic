@@ -10,7 +10,7 @@ heroImage: /blog/google-ai-mode-ads-australia-canada-singapore-uk-hero.webp
 heroImageAlt: Google AI Mode ads: Australia, Canada, Singapore and a UK update | Human Made Logic
 cardImage: /blog/cards/google-ai-mode-ads-australia-canada-singapore-uk.webp
 cardImage2x: /blog/cards/google-ai-mode-ads-australia-canada-singapore-uk@2x.webp
-ogImage: /og/blog/google-ai-mode-ads-australia-canada-singapore-uk.png
+ogImage: /og/blog/og_google-ai-mode-ads-uk-update_1200x630_v2.png
 readingMinutes: 0
 draft: false
 keyPoints: ["Google is scaling ads in AI Mode in 10 new countries, including Australia, Canada and Singapore ([Google, 28 Oct 2026, opened 29 Nov 2026](https://blog.google/products/ads-commerce/ads-in-ai-mode-global/)).","Google still lists the UK as planned for Q4 2026, not as a live market ([Google, 28 Oct 2026, opened 29 Nov 2026](https://blog.google/products/ads-commerce/ads-in-ai-mode-global/)).","A third-party tracker, Adthena, reported seeing UK AI Mode ads on 2 November 2026. That is Adthena's observation, not a Google confirmation ([Adthena, 2 Nov 2026](https://www.adthena.com/resources/blog/google-ai-mode-ads-uk/)).","Google's Ads Help country list for ads within AI Overviews and AI Mode still omits the UK ([Google Ads Help, opened 29 Nov 2026](https://support.google.com/google-ads/answer/18826097)).","Google says existing Search, Shopping and Performance Max campaigns are automatically eligible. It also says paid ads don't influence organic AI responses ([Google Ads Help](https://support.google.com/google-ads/answer/18826097))."]
