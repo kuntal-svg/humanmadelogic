@@ -1,5 +1,7 @@
+import { NextResponse } from 'next/server';
 import { createMcpHandler } from 'mcp-handler';
 import { mcpInstructions, mcpServerInfo, registerComlabsMcp } from '@/lib/mcp/register';
+import { clientKey, rateLimit } from '@/lib/rate-limit';
 
 export const runtime = 'nodejs';
 export const dynamic = 'force-dynamic';
@@ -15,4 +17,16 @@ const handler = createMcpHandler(
   },
 );
 
-export { handler as GET, handler as POST };
+export async function GET(request: Request) {
+  if (!rateLimit(`mcp:${clientKey(request)}`, 20, 60 * 60 * 1000)) {
+    return NextResponse.json({ error: 'Too many requests' }, { status: 429, headers: { 'Retry-After': '3600' } });
+  }
+  return handler(request);
+}
+
+export async function POST(request: Request) {
+  if (!rateLimit(`mcp:${clientKey(request)}`, 20, 60 * 60 * 1000)) {
+    return NextResponse.json({ error: 'Too many requests' }, { status: 429, headers: { 'Retry-After': '3600' } });
+  }
+  return handler(request);
+}
