@@ -55,7 +55,7 @@ export function CookieConsent() {
     <>
       {showBanner && (
         <div
-          role="dialog"
+          role="region"
           aria-labelledby={titleId}
           className="pointer-events-auto fixed inset-x-0 bottom-0 z-[70] border-t border-obsidian/15 bg-paper/95 p-5 pb-[max(1.25rem,env(safe-area-inset-bottom))] shadow-[0_-12px_40px_-16px_rgba(21,21,21,0.35)] backdrop-blur-md sm:p-6"
         >
@@ -88,21 +88,21 @@ export function CookieConsent() {
               <button
                 type="button"
                 onClick={() => setManageOpen(true)}
-                className="inline-flex min-h-[44px] items-center rounded-full border border-obsidian/20 px-5 text-[14px] transition-colors hover:border-obsidian/45"
+                className="inline-flex min-h-[44px] items-center rounded-full border border-obsidian/20 px-5 text-[14px] transition-colors hover:border-obsidian/45 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-obsidian"
               >
                 Manage options
               </button>
               <button
                 type="button"
                 onClick={() => setConsent(rejectNonEssential())}
-                className="inline-flex min-h-[44px] items-center rounded-full border border-obsidian/20 px-5 text-[14px] transition-colors hover:border-obsidian/45"
+                className="inline-flex min-h-[44px] items-center rounded-full border border-obsidian/20 px-5 text-[14px] transition-colors hover:border-obsidian/45 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-obsidian"
               >
                 Reject non-essential
               </button>
               <button
                 type="button"
                 onClick={() => setConsent(acceptAll())}
-                className="inline-flex min-h-[44px] items-center rounded-full bg-obsidian px-5 text-[14px] font-medium text-paper transition-colors hover:bg-obsidian/85"
+                className="inline-flex min-h-[44px] items-center rounded-full border border-obsidian/20 px-5 text-[14px] transition-colors hover:border-obsidian/45 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-obsidian"
               >
                 Accept all
               </button>
@@ -115,7 +115,7 @@ export function CookieConsent() {
         <button
           type="button"
           onClick={() => setManageOpen(true)}
-          className="pointer-events-auto fixed bottom-4 left-4 z-[60] inline-flex min-h-[44px] items-center rounded-full border border-obsidian/15 bg-paper/90 px-4 py-2 text-[13px] text-slate shadow-md backdrop-blur hover:text-obsidian"
+          className="pointer-events-auto fixed bottom-4 left-4 z-[60] inline-flex min-h-[44px] items-center rounded-full border border-obsidian/15 bg-paper/90 px-4 py-2 text-[13px] text-slate shadow-md backdrop-blur hover:text-obsidian focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-obsidian"
         >
           Cookie settings
         </button>
@@ -150,7 +150,7 @@ export function CookieConsent() {
               <label className="flex cursor-pointer gap-4 rounded-[12px] border border-obsidian/10 p-4">
                 <input
                   type="checkbox"
-                  className="mt-1 h-4 w-4 accent-obsidian"
+                  className="mt-1 h-4 w-4 accent-obsidian focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-obsidian"
                   checked={analytics}
                   onChange={(event) => setAnalytics(event.target.checked)}
                 />
@@ -165,7 +165,7 @@ export function CookieConsent() {
               <label className="flex cursor-pointer gap-4 rounded-[12px] border border-obsidian/10 p-4">
                 <input
                   type="checkbox"
-                  className="mt-1 h-4 w-4 accent-obsidian"
+                  className="mt-1 h-4 w-4 accent-obsidian focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-obsidian"
                   checked={marketing}
                   onChange={(event) => setMarketing(event.target.checked)}
                 />
@@ -183,7 +183,7 @@ export function CookieConsent() {
             <button
               type="button"
               onClick={closeManage}
-              className="inline-flex min-h-[44px] items-center rounded-full border border-obsidian/20 px-4 text-[14px]"
+              className="inline-flex min-h-[44px] items-center rounded-full border border-obsidian/20 px-4 text-[14px] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-obsidian"
             >
               Cancel
             </button>
@@ -193,7 +193,7 @@ export function CookieConsent() {
                 setConsent(rejectNonEssential());
                 closeManage();
               }}
-              className="inline-flex min-h-[44px] items-center rounded-full border border-obsidian/20 px-4 text-[14px]"
+              className="inline-flex min-h-[44px] items-center rounded-full border border-obsidian/20 px-4 text-[14px] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-obsidian"
             >
               Reject non-essential
             </button>
@@ -203,7 +203,7 @@ export function CookieConsent() {
                 setConsent(savePreferences(analytics, marketing));
                 closeManage();
               }}
-              className="inline-flex min-h-[44px] items-center rounded-full bg-obsidian px-4 text-[14px] font-medium text-paper"
+              className="inline-flex min-h-[44px] items-center rounded-full bg-obsidian px-4 text-[14px] font-medium text-paper focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-obsidian"
             >
               Save preferences
             </button>
